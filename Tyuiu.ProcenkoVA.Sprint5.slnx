@@ -34,4 +34,9 @@
     <Project Path="Tyuiu.ProcenkoVA.Sprint5.Task6.V9.Test/Tyuiu.ProcenkoVA.Sprint5.Task6.V9.Test.csproj" />
     <Project Path="Tyuiu.ProcenkoVA.Sprint5.Task6.V9/Tyuiu.ProcenkoVA.Sprint5.Task6.V9.csproj" />
   </Folder>
+  <Folder Name="/Task7/">
+    <Project Path="Tyuiu.ProcenkoVA.Sprint5.Task7.V26.Lib/Tyuiu.ProcenkoVA.Sprint5.Task7.V26.Lib.csproj" />
+    <Project Path="Tyuiu.ProcenkoVA.Sprint5.Task7.V26.Test/Tyuiu.ProcenkoVA.Sprint5.Task7.V26.Test.csproj" />
+    <Project Path="Tyuiu.ProcenkoVA.Sprint5.Task7.V26/Tyuiu.ProcenkoVA.Sprint5.Task7.V26.csproj" />
+  </Folder>
 </Solution>
